@@ -1,7 +1,3 @@
-Welcome to the Mubarak Python-Django wiki!
-
-# Create Simple Python Django Project to Project and App
-
 ### Installation of Django
 > pip install django
 
