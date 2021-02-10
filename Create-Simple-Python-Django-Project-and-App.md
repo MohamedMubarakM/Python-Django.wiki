@@ -15,9 +15,11 @@ or
 > python -m django startproject DJP
 2. Go inside Poject Folder(DJP)
 > cd DJP
-3. Create Django App inside the Django Project
+3. Create Django App inside the Django Project(DjpApp is my Django Project Name)
 > python -m django startapp DjpApp
+
           or
+
 > python manage.py startapp DjpApp
 4. Run the Project
 >  python manage.py runserver
