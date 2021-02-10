@@ -1,25 +1,28 @@
 ### Installation of Django
-> pip install django
-
+`pip install django`
 or
-
-> _python -m pip install django_
+`python -m pip install django`
 
 ### Check Installion
-> python -m django --version
+`python -m django --version`
 
 
 ## Make your own Project Steps
 
 1. Create Django Project(DJP is my Django Project Name)
-> python -m django startproject DJP
+
+`python -m django startproject DJP`
+
 2. Go inside Poject Folder(DJP)
-> cd DJP
+
+`cd DJP`
+
 3. Create Django App inside the Django Project(DjpApp is my Django Project Name)
-> python -m django startapp DjpApp
 
-          or
+`python -m django startapp DjpApp`
+or
+`python manage.py startapp DjpApp`
 
-> python manage.py startapp DjpApp
 4. Run the Project
->  python manage.py runserver
+
+`python manage.py runserver`
